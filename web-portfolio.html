@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Azim — Web Developer</title>
+  <meta name="description" content="Frontend-focused full-stack developer based in Kuala Lumpur. Building responsive, data-driven web applications." />
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Mohammad Azim — Web Developer" />
+  <meta property="og:description" content="Frontend-focused full-stack developer based in Kuala Lumpur." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="assets/style.css" />
+
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <span class="nav-logo">Azim.</span>
+    <ul class="nav-links">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#" class="nav-resume">Resume ↗</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+    <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+    <a href="#about" onclick="closeMobileMenu()">About</a>
+    <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+    <a href="#">Resume ↗</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="hero-eyebrow">Frontend-focused full-stack developer</div>
+          <h1 class="hero-name">
+            Hi, I'm<br><em>Mohammad&nbsp;Azim</em>
+          </h1>
+          <p class="hero-desc">
+            I build <strong>responsive, data-driven web applications</strong> — from clean landing pages to full vendor management systems. Currently working at Go Tifi, based in Kuala Lumpur.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">See my work</a>
+            <a href="#experience" class="btn-ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+              Scroll down
+            </a>
+          </div>
+          <div class="stack-bar">
+            <span class="stack-bar-label">Stack</span>
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Alpine.js</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+
+        <div class="hero-cards">
+          <div class="info-card">
+            <div class="info-card-label">Location</div>
+            <div class="info-card-val">Setapak, Kuala Lumpur</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Currently at</div>
+            <div class="info-card-val">Go Tifi · Junior Web Developer</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Education</div>
+            <div class="info-card-val">
+              BSc Computer Science<br>
+              <a href="https://ump.edu.my" target="_blank" rel="noopener">Universiti Malaysia Pahang</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Contact</div>
+            <div class="info-card-val">
+              <a href="mailto:azimhalim7@gmail.com">azimhalim7@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <p class="sec-label">Experience</p>
+      <div class="timeline">
+
+        <div class="t-entry reveal">
+          <div class="t-date">
+            Sep 2025 – Present
+            <div class="t-loc">Kuala Lumpur</div>
+          </div>
+          <div>
+            <div class="t-role">Junior Web Developer</div>
+            <div class="t-company"><span class="dot"></span>Go Tifi</div>
+            <div class="t-bullets">
+              <div class="t-bullet">Built and maintained a Vendor Management System with admin user creation, audit logging, and IP/email security trails.</div>
+              <div class="t-bullet">Developed a hotel product management interface with rich text editing, dynamic fields, and a margin-based pricing engine (flat-rate and percentage markups).</div>
+              <div class="t-bullet">Implemented a multi-stage sales order cancellation flow with status transitions across orders, vouchers, and pricing adjustments.</div>
+              <div class="t-bullet">Migrated the admin attraction module into the vendor portal with full CRUD and clean separation of concerns.</div>
+            </div>
+            <div class="t-tags">
+              <span class="t-tag">PHP</span>
+              <span class="t-tag">MySQL</span>
+              <span class="t-tag">JavaScript</span>
+              <span class="t-tag">HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-entry reveal">
+          <div class="t-date">
+            Mar – Jul 2025
+            <div class="t-loc">Cheras, KL</div>
+          </div>
+          <div>
+            <div class="t-role">Junior Web Developer</div>
+            <div class="t-company"><span class="dot"></span>TextStation Design</div>
+            <div class="t-bullets">
+              <div class="t-bullet">Designed and built responsive websites using HTML, CSS, JavaScript, and WordPress.</div>
+              <div class="t-bullet">Customized themes and plugins; handled SEO optimization and cross-browser compatibility.</div>
+              <div class="t-bullet">Maintained site stability through regular audits, bug fixes, and CMS/plugin updates.</div>
+            </div>
+            <div class="t-tags">
+              <span class="t-tag">WordPress</span>
+              <span class="t-tag">JavaScript</span>
+              <span class="t-tag">HTML/CSS</span>
+              <span class="t-tag">SEO</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-entry reveal">
+          <div class="t-date">
+            Mar – Aug 2024
+            <div class="t-loc">Malaysia</div>
+          </div>
+          <div>
+            <div class="t-role">Internship Trainee</div>
+            <div class="t-company"><span class="dot"></span>ICT Zone Sdn. Bhd.</div>
+            <div class="t-bullets">
+              <div class="t-bullet">PC maintenance, system imaging, storage upgrades, and RAM installations.</div>
+              <div class="t-bullet">Preventive maintenance at PNM and deployment support at POS Malaysia.</div>
+            </div>
+            <div class="t-tags">
+              <span class="t-tag">Hardware</span>
+              <span class="t-tag">IT Support</span>
+              <span class="t-tag">Excel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-entry reveal">
+          <div class="t-date">
+            Feb – Jul 2020
+            <div class="t-loc">UMP, Pahang</div>
+          </div>
+          <div>
+            <div class="t-role">Internship — System &amp; Web Developer</div>
+            <div class="t-company"><span class="dot"></span>Pusat Kualiti &amp; Pematuhan Akademik UMP</div>
+            <div class="t-bullets">
+              <div class="t-bullet">Developed and maintained PKPA UMP's accreditation website on Joomla!</div>
+              <div class="t-bullet">Assisted in programming the accreditation system using HTML, CSS, and JavaScript.</div>
+              <div class="t-bullet">Designed institutional posters using Adobe Illustrator and Photoshop.</div>
+            </div>
+            <div class="t-tags">
+              <span class="t-tag">Joomla!</span>
+              <span class="t-tag">HTML/CSS</span>
+              <span class="t-tag">Adobe Illustrator</span>
+              <span class="t-tag">Photoshop</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <p class="sec-label">Projects</p>
+      <div class="projects-list">
+
+        <!-- Sirrihatt -->
+        <div class="proj-card reveal">
+          <div class="proj-thumb">
+            <!-- Replace src with actual screenshot -->
+            <!-- <img src="img/sirrihatt-screenshot.jpg" alt="Sirrihatt Subsea Services website screenshot" /> -->
+            <div class="proj-thumb-placeholder">
+              <div class="proj-thumb-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <span class="proj-thumb-hint">screenshot goes here</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div>
+              <div class="proj-meta-top">
+                <span class="proj-type">Freelance</span>
+                <span class="proj-year">2025</span>
+              </div>
+              <div class="proj-title">Sirrihatt Subsea Services</div>
+              <p class="proj-desc">
+                Company website for a Malaysian subsea inspection and asset integrity firm in the oil &amp; gas and marine industries. Features a services showcase, products listing, certifications carousel with lightbox, and a contact form — built with full OpenGraph metadata and SEO setup for discoverability.
+              </p>
+            </div>
+            <div class="proj-footer">
+              <div class="proj-tags">
+                <span class="proj-tag">HTML</span>
+                <span class="proj-tag">Tailwind CSS</span>
+                <span class="proj-tag">Alpine.js</span>
+                <span class="proj-tag">Swiper.js</span>
+                <span class="proj-tag">Web3Forms</span>
+                <span class="proj-tag">OpenGraph</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://sirrihattsubsea.com/" target="_blank" rel="noopener" class="proj-link gold">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live site
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wedding Invitation -->
+        <div class="proj-card flip reveal">
+          <div class="proj-body">
+            <div>
+              <div class="proj-meta-top">
+                <span class="proj-type">Personal project</span>
+                <span class="proj-year">2025</span>
+              </div>
+              <div class="proj-title">Wedding Invitation e-Card</div>
+              <p class="proj-desc">
+                A pair of digital wedding invitation cards built for my own wedding — Azim &amp; Hildania, July 2026. Features smooth scroll animations with Lenis, RSVP functionality, and two regional variants deployed to Vercel. OpenGraph previews ensure the cards share beautifully on WhatsApp.
+              </p>
+            </div>
+            <div class="proj-footer">
+              <div class="proj-tags">
+                <span class="proj-tag">HTML</span>
+                <span class="proj-tag">Tailwind CSS</span>
+                <span class="proj-tag">Vite</span>
+                <span class="proj-tag">Lenis</span>
+                <span class="proj-tag">JavaScript</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://wedding-selangor-invitation.vercel.app/" target="_blank" rel="noopener" class="proj-link gold">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Selangor
+                </a>
+                <a href="https://wedding-invitation-card-opal.vercel.app/" target="_blank" rel="noopener" class="proj-link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Ver. 2
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="proj-thumb">
+            <!-- Replace src with actual screenshot -->
+            <!-- <img src="img/wedding-screenshot.jpg" alt="Wedding invitation e-card screenshot" /> -->
+            <div class="proj-thumb-placeholder">
+              <div class="proj-thumb-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <span class="proj-thumb-hint">screenshot goes here</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <p class="sec-label">About</p>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>frontend-focused web developer</strong> with a knack for building full-stack features that are both functional and well-crafted. My background spans responsive UI work, CMS customisation, and complex backend flows like vendor management systems and multi-stage order pipelines.
+          </p>
+          <p>
+            I hold a <strong>Bachelor of Computer Science (Graphics &amp; Multimedia Technology)</strong> from Universiti Malaysia Pahang — which means I'm equally comfortable thinking about code architecture and visual design.
+          </p>
+          <p>
+            Outside of work, I stay active: former faculty football team member, Hero Rescue Volunteer, and Top 3 presenter at the FYPRO-COM Exhibition.
+          </p>
+        </div>
+        <div class="skills-col reveal">
+          <div>
+            <div class="skill-group-label">Frontend</div>
+            <div class="skill-tags">
+              <span class="s-tag">HTML/CSS</span>
+              <span class="s-tag">JavaScript</span>
+              <span class="s-tag">React</span>
+              <span class="s-tag">Tailwind CSS</span>
+              <span class="s-tag">Alpine.js</span>
+              <span class="s-tag">Swiper.js</span>
+              <span class="s-tag">Bootstrap</span>
+            </div>
+          </div>
+          <div>
+            <div class="skill-group-label">Backend &amp; CMS</div>
+            <div class="skill-tags">
+              <span class="s-tag">PHP</span>
+              <span class="s-tag">MySQL</span>
+              <span class="s-tag">WordPress</span>
+              <span class="s-tag">Joomla!</span>
+              <span class="s-tag">Git</span>
+            </div>
+          </div>
+          <div>
+            <div class="skill-group-label">Multimedia &amp; Design</div>
+            <div class="skill-tags">
+              <span class="s-tag">Adobe Illustrator</span>
+              <span class="s-tag">Photoshop</span>
+              <span class="s-tag">Premiere Pro</span>
+              <span class="s-tag">Autodesk Maya</span>
+              <span class="s-tag">Unity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <p class="sec-label">Contact</p>
+      <div class="reveal">
+        <h2 class="contact-head">Let's build something<br><em>great together.</em></h2>
+        <p class="contact-sub">Open to freelance work, full-time roles, and interesting collaborations.</p>
+        <div class="contact-links">
+          <a href="mailto:azimhalim7@gmail.com" class="c-link gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+            azimhalim7@gmail.com
+          </a>
+          <a href="tel:+60183239203" class="c-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l1.27-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +6018-323 9203
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-copy">© 2026 Mohammad Azim bin Abdul Halim</span>
+        <a href="#hero" class="footer-top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          Back to top
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP FAB -->
+  <button id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script/script1.js"></script>
+</body>
+</html>
